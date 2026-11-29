@@ -1,0 +1,17 @@
+{
+  "name": "소미의 대모험: 올림푸스로의 여행",
+  "short_name": "소미의 대모험",
+  "description": "8세 김소미(초1)를 위한 라그나로크 스타일 2D 아이소메트릭 교육용 RPG",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#5ea84f",
+  "theme_color": "#3d5a80",
+  "icons": [
+    {
+      "src": "./assets/sprites/somi.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}
