@@ -1,7 +1,7 @@
 {
-  "name": "소미의 대모험: 올림푸스로의 여행",
+  "name": "소미의 대모험: 100부작 올림포스 대서사시",
   "short_name": "소미의 대모험",
-  "description": "8세 김소미(초1)를 위한 라그나로크 스타일 2D 아이소메트릭 교육용 RPG",
+  "description": "초등 1~2학년을 위한 100부작 올림포스 교육 RPG & 100종 아케이드 오락실",
   "start_url": "./",
   "display": "fullscreen",
   "orientation": "landscape",
